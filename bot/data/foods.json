@@ -1,0 +1,382 @@
+[
+  {
+    "name": "Овсянка на воде",
+    "kcal": 68,
+    "protein": 2.4,
+    "fat": 1.4,
+    "carbs": 12,
+    "category": "breakfast",
+    "allergens": ["глютен"],
+    "cooking_time": 10,
+    "cost_level": "low"
+  },
+  {
+    "name": "Гречневая каша",
+    "kcal": 92,
+    "protein": 3.4,
+    "fat": 1.0,
+    "carbs": 19,
+    "category": "breakfast",
+    "allergens": [],
+    "cooking_time": 15,
+    "cost_level": "low"
+  },
+  {
+    "name": "Рисовая каша",
+    "kcal": 97,
+    "protein": 2.1,
+    "fat": 0.5,
+    "carbs": 21.3,
+    "category": "breakfast",
+    "allergens": [],
+    "cooking_time": 15,
+    "cost_level": "low"
+  },
+  {
+    "name": "Омлет",
+    "kcal": 154,
+    "protein": 11,
+    "fat": 11,
+    "carbs": 1,
+    "category": "breakfast",
+    "allergens": ["яйца", "молоко"],
+    "cooking_time": 10,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Творог 5%",
+    "kcal": 121,
+    "protein": 17,
+    "fat": 5,
+    "carbs": 3,
+    "category": "breakfast",
+    "allergens": ["молоко"],
+    "cooking_time": 0,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Греческий йогурт",
+    "kcal": 82,
+    "protein": 8.5,
+    "fat": 4.4,
+    "carbs": 3.8,
+    "category": "breakfast",
+    "allergens": ["молоко"],
+    "cooking_time": 0,
+    "cost_level": "medium"
+  },
+
+  {
+    "name": "Куриная грудка",
+    "kcal": 165,
+    "protein": 31,
+    "fat": 3.6,
+    "carbs": 0,
+    "category": "protein",
+    "allergens": [],
+    "cooking_time": 20,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Индейка (филе)",
+    "kcal": 135,
+    "protein": 29,
+    "fat": 1,
+    "carbs": 0,
+    "category": "protein",
+    "allergens": [],
+    "cooking_time": 20,
+    "cost_level": "high"
+  },
+  {
+    "name": "Говядина постная",
+    "kcal": 187,
+    "protein": 26,
+    "fat": 9,
+    "carbs": 0,
+    "category": "protein",
+    "allergens": [],
+    "cooking_time": 40,
+    "cost_level": "high"
+  },
+  {
+    "name": "Лосось",
+    "kcal": 208,
+    "protein": 20,
+    "fat": 13,
+    "carbs": 0,
+    "category": "protein",
+    "allergens": ["рыба"],
+    "cooking_time": 20,
+    "cost_level": "high"
+  },
+  {
+    "name": "Тунец",
+    "kcal": 132,
+    "protein": 29,
+    "fat": 1,
+    "carbs": 0,
+    "category": "protein",
+    "allergens": ["рыба"],
+    "cooking_time": 15,
+    "cost_level": "high"
+  },
+  {
+    "name": "Хек",
+    "kcal": 86,
+    "protein": 16,
+    "fat": 2,
+    "carbs": 0,
+    "category": "protein",
+    "allergens": ["рыба"],
+    "cooking_time": 15,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Яйца варёные",
+    "kcal": 155,
+    "protein": 13,
+    "fat": 11,
+    "carbs": 1.1,
+    "category": "protein",
+    "allergens": ["яйца"],
+    "cooking_time": 8,
+    "cost_level": "low"
+  },
+
+  {
+    "name": "Гречка варёная",
+    "kcal": 110,
+    "protein": 4.2,
+    "fat": 1,
+    "carbs": 21,
+    "category": "side",
+    "allergens": [],
+    "cooking_time": 15,
+    "cost_level": "low"
+  },
+  {
+    "name": "Рис бурый",
+    "kcal": 111,
+    "protein": 2.6,
+    "fat": 0.9,
+    "carbs": 23,
+    "category": "side",
+    "allergens": [],
+    "cooking_time": 25,
+    "cost_level": "low"
+  },
+  {
+    "name": "Булгур",
+    "kcal": 142,
+    "protein": 4.5,
+    "fat": 0.8,
+    "carbs": 28,
+    "category": "side",
+    "allergens": [],
+    "cooking_time": 15,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Киноа",
+    "kcal": 120,
+    "protein": 4.4,
+    "fat": 1.9,
+    "carbs": 21,
+    "category": "side",
+    "allergens": [],
+    "cooking_time": 20,
+    "cost_level": "high"
+  },
+  {
+    "name": "Паста цельнозерновая",
+    "kcal": 124,
+    "protein": 5,
+    "fat": 0.8,
+    "carbs": 25,
+    "category": "side",
+    "allergens": ["глютен"],
+    "cooking_time": 10,
+    "cost_level": "low"
+  },
+  {
+    "name": "Картофель отварной",
+    "kcal": 82,
+    "protein": 2,
+    "fat": 0.1,
+    "carbs": 19,
+    "category": "side",
+    "allergens": [],
+    "cooking_time": 20,
+    "cost_level": "low"
+  },
+
+  {
+    "name": "Огурцы",
+    "kcal": 15,
+    "protein": 0.7,
+    "fat": 0.1,
+    "carbs": 3,
+    "category": "vegetables",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "low"
+  },
+  {
+    "name": "Помидоры",
+    "kcal": 18,
+    "protein": 0.9,
+    "fat": 0.2,
+    "carbs": 3.9,
+    "category": "vegetables",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "low"
+  },
+  {
+    "name": "Шпинат",
+    "kcal": 23,
+    "protein": 2.9,
+    "fat": 0.4,
+    "carbs": 3.6,
+    "category": "vegetables",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Брокколи",
+    "kcal": 34,
+    "protein": 2.8,
+    "fat": 0.4,
+    "carbs": 7,
+    "category": "vegetables",
+    "allergens": [],
+    "cooking_time": 5,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Цветная капуста",
+    "kcal": 30,
+    "protein": 2.4,
+    "fat": 0.3,
+    "carbs": 5,
+    "category": "vegetables",
+    "allergens": [],
+    "cooking_time": 7,
+    "cost_level": "low"
+  },
+
+  {
+    "name": "Яблоко",
+    "kcal": 52,
+    "protein": 0.3,
+    "fat": 0.2,
+    "carbs": 14,
+    "category": "fruits",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "low"
+  },
+  {
+    "name": "Банан",
+    "kcal": 96,
+    "protein": 1.5,
+    "fat": 0.5,
+    "carbs": 27,
+    "category": "fruits",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "low"
+  },
+  {
+    "name": "Груша",
+    "kcal": 57,
+    "protein": 0.4,
+    "fat": 0.1,
+    "carbs": 15,
+    "category": "fruits",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "low"
+  },
+  {
+    "name": "Черника",
+    "kcal": 57,
+    "protein": 0.7,
+    "fat": 0.3,
+    "carbs": 14,
+    "category": "fruits",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "medium"
+  },
+
+  {
+    "name": "Миндаль",
+    "kcal": 576,
+    "protein": 21,
+    "fat": 49,
+    "carbs": 22,
+    "category": "snacks",
+    "allergens": ["орехи"],
+    "cooking_time": 0,
+    "cost_level": "high"
+  },
+  {
+    "name": "Грецкие орехи",
+    "kcal": 654,
+    "protein": 15,
+    "fat": 65,
+    "carbs": 14,
+    "category": "snacks",
+    "allergens": ["орехи"],
+    "cooking_time": 0,
+    "cost_level": "high"
+  },
+  {
+    "name": "Йогурт натуральный",
+    "kcal": 61,
+    "protein": 3.5,
+    "fat": 3.3,
+    "carbs": 4.7,
+    "category": "snacks",
+    "allergens": ["молоко"],
+    "cooking_time": 0,
+    "cost_level": "medium"
+  },
+  {
+    "name": "Протеиновый батончик",
+    "kcal": 380,
+    "protein": 28,
+    "fat": 12,
+    "carbs": 35,
+    "category": "snacks",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "high"
+  },
+
+  {
+    "name": "Оливковое масло",
+    "kcal": 900,
+    "protein": 0,
+    "fat": 100,
+    "carbs": 0,
+    "category": "condiments",
+    "allergens": [],
+    "cooking_time": 0,
+    "cost_level": "high"
+  },
+  {
+    "name": "Соевый соус",
+    "kcal": 53,
+    "protein": 8,
+    "fat": 0,
+    "carbs": 5,
+    "category": "condiments",
+    "allergens": ["соевые"],
+    "cooking_time": 0,
+    "cost_level": "medium"
+  }
+]
